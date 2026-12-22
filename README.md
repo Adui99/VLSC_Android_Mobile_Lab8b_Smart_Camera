@@ -7,7 +7,7 @@
 
 ---
 
-## 🚀 Cài đặt & Cấu hình
+## Cài đặt và cấu hình
 
 1. **Lấy khóa API**:
    - Truy cập [https://aistudio.google.com](https://aistudio.google.com) và tạo khóa Gemini API.
@@ -25,14 +25,16 @@
 
 ---
 
-## 📷 Ảnh chụp màn hình
+## Ảnh chụp màn hình minh chứng
 
-![Màn hình chính](screenshots/main.png)  
-![Kết quả Gemini](screenshots/result.png)
+| Giao diện chính và xem trước Camera | Kết quả phân tích hình ảnh từ Gemini AI |
+| :---: | :---: |
+| <img src="screenshots/anh1.png" width="320" alt="Giao diện xem trước CameraX"> | <img src="screenshots/anh2.png" width="320" alt="Kết quả phân tích từ Gemini AI"> |
+| *Hình 1: Giao diện khi mở ứng dụng với khung xem trước trực tiếp từ CameraX bên trái, menu chọn Gemini model và ô nhập prompt.* | *Hình 2: Màn hình sau khi bấm chụp ảnh và nhận phản hồi mô tả chi tiết bằng tiếng Việt từ Gemini API.* |
 
 ---
 
-## ⚠️ Giới hạn đã biết
+## Giới hạn đã biết
 
 - Cần kết nối Internet ổn định để gửi request REST tới Gemini API.
 - Ảnh thu nhỏ tối đa `1024px` để tối ưu dung lượng và tránh lỗi payload lớn (HTTP 400).
