@@ -2,7 +2,8 @@
 
 Ứng dụng Android chụp ảnh bằng CameraX, nén và chuyển đổi ảnh sang định dạng Base64 để gửi kèm câu hỏi tới Google Gemini Multimodal API (`gemini-2.5-flash`) trả về kết quả phân tích nội dung hình ảnh.
 
-- **Sinh viên thực hiện**: MSSV `2500114656`
+- **Sinh viên thực hiện**: Hoàng Khương Duy
+- **MSSV** `2500114656`
 - **GitHub Repository**: [https://github.com/Adui99/VLSC_Android_Mobile_Lab8b_Smart_Camera](https://github.com/Adui99/VLSC_Android_Mobile_Lab8b_Smart_Camera)
 
 ---
